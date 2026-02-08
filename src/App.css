@@ -1,31 +1,37 @@
-.App {
-  text-align: center;
+body{
+  background-color: #260259;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app {
+  max-height: 800px;
+  margin: 0 auto;
+  padding: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.logo1{
+  width: 200px;
+  height: auto;
+  
+  margin-bottom: 20px;
+}
+.btn-primary {
+  background-color: #F29829 !important;
+  border-color: #b26b15 !important;
+  color: #ffffff !important;
 }
 
-.App-link {
-  color: #61dafb;
+.btn-primary:hover {
+  background-color: #b26b15 !important;
+  border-color: #F29829 !important;
+  color: #ffffff !important;
 }
 
-.heart {
-  color: #ff0000;
-}
 
-.small {
-  font-size: 0.75rem;
+.img-responsive {
+  height: 50%;
+  width: auto;
+  border-radius: 1rem;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
 }
